@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Climbing & Safety| Alpine Ascents</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family= :ital,wght@0,300..700;1,300..700&family=Instrument+Serif:ital@0;1&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+        rel="stylesheet">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="../assets/css/link.css">
+
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark alpine-navbar sticky-top">
+
+        <div class="container">
+
+            <!-- Website Logo -->
+            <a class="navbar-brand d-flex align-items-center" href="#">
+
+                <img src="../assets/images/logo 2.png" alt="Alpine Ascents Logo" class="navbar-logo">
+
+                <span class="brand-text">ALPINE ASCENTS</span>
+
+            </a>
+
+            <!-- Mobile Menu Button -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#alpineNav"
+                aria-controls="alpineNav" aria-expanded="false" aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <!-- Navigation Links -->
+            <div class="collapse navbar-collapse" id="alpineNav">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="latestDevelopments.html">Developments</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="mountain-stories.html">Mountain Stories</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="climbing-&-safety.html">Climbing & Safety</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="gallery.html">Gallery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="mountain-guide.html">Mountain Guide</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="guidelines.html">Guidelines</a>
+                    </li>
+
+                </ul>
+                <ul class="navbar-nav ms-auto">
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+    <!-- <div class="mountain-ticker">
+
+        <div class="container-fluid">
+
+            <div class="row align-items-center text-center g-3">
+
+                <div class="col-12 col-md-4">
+
+                    <div class="ticker-item justify-content-center">
+
+                        <i class="bi bi-calendar3"></i>
+                        <span id="current-date">Loading date...</span>
+
+                    </div>
+
+                </div>
+
+                <div class="col-12 col-md-4">
+
+                    <div class="ticker-item justify-content-center">
+
+                        <i class="bi bi-clock"></i>
+                        <span id="current-time">Loading time...</span>
+
+                    </div>
+
+                </div>
+
+                <div class="col-12 col-md-4">
+
+                    <div class="ticker-item justify-content-center">
+
+                        <i class="bi bi-geo-alt"></i>
+                        <span id="visitor-location">Detecting location...</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div> -->
+
+
+    <section id="hazards" class="py-5 page-section">
+
+        <div class="container">
+
+            <!-- Heading -->
+            <div class="text-center hazard-heading mb-5">
+                <span>UNDERSTAND THE RISKS</span>
+                <h1>Mountain Hazards</h1>
+                <p>Explore common mountain dangers and learn how to stay safe.</p>
+            </div>
+
+            <div class="row g-4 align-items-center">
+
+                <!-- Left Side: Hazard Selection -->
+                <div class="col-md-5">
+
+                    <button class="hazard-option active" onclick="changeHazard('avalanche', this)">
+                        <span>01</span>
+                        <span>Avalanches</span>
+                        <span class="risk-text">HIGH RISK</span>
+                    </button>
+
+                    <button class="hazard-option" onclick="changeHazard('altitude', this)">
+                        <span>02</span>
+                        <span>Altitude Sickness</span>
+                        <span class="risk-text">MODERATE-HIGH</span>
+                    </button>
+
+                    <button class="hazard-option" onclick="changeHazard('frostbite', this)">
+                        <span>03</span>
+                        <span>Frostbite</span>
+                        <span class="risk-text">HIGH RISK</span>
+                    </button>
+
+                    <button class="hazard-option" onclick="changeHazard('weather', this)">
+                        <span>04</span>
+                        <span>Bad Weather</span>
+                        <span class="risk-text">VARIABLE</span>
+                    </button>
+
+                </div>
+
+                <!-- Right Side: Information Panel -->
+                <div class="col-md-7">
+
+                    <div class="hazard-detail">
+
+                        <img id="hazardImage" src="../assets/images/hazard  1.jpg" alt="Mountain hazard">
+
+                        <div class="hazard-info">
+
+                            <span id="hazardRisk">HIGH RISK</span>
+
+                            <h2 id="hazardTitle">Avalanches</h2>
+
+                            <p id="hazardDescription">
+                                Sudden movement of snow down a mountain slope.
+                            </p>
+
+                            <h4>How to Stay Safe</h4>
+
+                            <ul id="hazardSafety">
+                                <li>Check avalanche forecasts</li>
+                                <li>Avoid steep slopes</li>
+                                <li>Follow trained guides</li>
+                            </ul>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+
+    <!-- ===== SHELTERING ===== -->
+    <section id="sheltering" class="page-section">
+        <main class="container">
+            <div class="text-center mb-5">
+                <h1 class="main-heading">Mountain Sheltering</h1>
+                <p class="intro">Sheltering is an important part of mountaineering. It protects climbers from harsh
+                    weather and provides a comfortable place to rest during mountain expeditions.</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="shelter-card">
+                        <img src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=600">
+                        <div class="card-body">
+                            <h2 class="card-title">MOUNTAIN TENT</h2>
+                            <h3>1- Weather Protection:</h3>
+                            <p>Mountain tents protect climbers from wind, rain and snow.</p>
+                            <h3>2- Strong Structure:</h3>
+                            <p>Special tents are designed to handle challenging mountain conditions.</p>
+                            <h3>3- Resting Space:</h3>
+                            <p>They provide a safe place to rest during expeditions.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="shelter-card">
+                        <img src="../assets/images/trekking pole.jpg" alt="">
+                        <div class="card-body">
+                            <h2 class="card-title">SHELTER & CAMPS</h2>
+                            <h3>1- Safe Camps:</h3>
+                            <p>Camps provide a resting place during mountain journeys.</p>
+                            <h3>2- Organized Area:</h3>
+                            <p>Equipment and supplies are kept properly arranged.</p>
+                            <h3>3- Resting Place:</h3>
+                            <p>Shelters help climbers relax between climbing stages.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="shelter-card">
+                        <img src="../assets/images/sleeping equipment.jpg">
+                        <div class="card-body">
+                            <h2 class="card-title">SLEEPING EQUIPMENT</h2>
+                            <h3>1- Sleeping Bags:</h3>
+                            <p>Sleeping bags help climbers stay warm during cold nights.</p>
+                            <h3>2- Sleeping Mats:</h3>
+                            <p>Mats provide comfort and insulation from cold ground.</p>
+                            <h3>3- Proper Rest:</h3>
+                            <p>Good sleeping equipment helps climbers get enough rest.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="shelter-card">
+                        <img src="../assets/images/cold weather.jpg">
+                        <div class="card-body">
+                            <h2 class="card-title">COLD WEATHER PROTECTION</h2>
+                            <h3>1- Warm Clothing:</h3>
+                            <p>Warm layers protect the body from low temperatures.</p>
+                            <h3>2- Waterproof Clothing:</h3>
+                            <p>Waterproof jackets protect against rain and snow.</p>
+                            <h3>3- Stay Dry:</h3>
+                            <p>Keeping clothes dry helps maintain body warmth.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </section>
+    <!-- ===== TECHNIQUES ===== -->
+    <section id="techniques" class="page-section">
+        <main class="container py-4">
+            <header>
+                <h1 class="page-title">Mountaineering Techniques</h1>
+                <p class="page-subtitle">Learn the basic skills that help climbers understand movement, balance, and
+                    safety in
+                    mountain environments.</p>
+            </header>
+            <section class="row g-4">
+                <div class="col-12 col-md-6 col-lg-4">
+                    <article class="card technique-card">
+                        <img src="..//assets/images/rock climbing.jpg" alt="Rock climbing">
+                        <div class="card-body">
+                            <h2>ROCK CLIMBING:</h2>
+                            <h3>Proper Foot Placement:</h3>
+                            <p>Placing your feet carefully on suitable footholds helps maintain balance and stability.
+                            </p>
+                            <h3>Using Handholds:</h3>
+                            <p>Handholds are parts of a rock or climbing wall that climbers use for support.</p>
+                            <h3>Maintaining Balance:</h3>
+                            <p>Keeping your body balanced helps you move comfortably and maintain control.</p>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <article class="card technique-card">
+                        <img src="..//assets/images/shelter and camps.jpg" alt="Trekking pole techniques">
+                        <div class="card-body">
+                            <h2>TREKKING POLE TECHNIQUES:</h2>
+                            <h3>Better Balance:</h3>
+                            <p>Trekking poles provide extra support and help hikers maintain balance on uneven paths.
+                            </p>
+                            <h3>Walking Support:</h3>
+                            <p>They can make uphill and downhill walking more comfortable.</p>
+                            <h3>Proper Use:</h3>
+                            <p>Learn how to adjust and use trekking poles from an experienced guide.</p>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <article class="card technique-card">
+                        <img src="..//assets/images/ice axe.jpg" alt="Ice axe and crampons">
+                        <div class="card-body">
+                            <h2>ICE AXE & CRAMPON AWARENESS:</h2>
+                            <h3>Ice Axe Knowledge:</h3>
+                            <p>An ice axe is specialised equipment used in some snow and ice activities.</p>
+                            <h3>Crampon Purpose:</h3>
+                            <p>Crampons attach to compatible boots and provide traction on snow and ice.</p>
+                            <h3>Safety Training:</h3>
+                            <p>Learn equipment handling from a qualified mountaineering instructor.</p>
+                        </div>
+                    </article>
+                </div>
+            </section>
+        </main>
+    </section>
+    <footer class="main-footer">
+
+        <div class="container footer-content">
+
+            <div class="row g-4">
+
+                <!-- BRAND SECTION -->
+
+                <div class="col-md-4">
+
+                    <h3 class="footer-logo">Alpine Ascents</h3>
+
+                    <p class="footer-tagline">
+                        Explore Beyond Limits
+                    </p>
+
+                    <p class="footer-description">
+                        Discover the beauty of mountains, explore new
+                        adventures and experience the spirit of mountaineering.
+                    </p>
+
+                    <div class="social-links">
+                        <a href="index.html">F</a>
+                        <a href="locations.html">I</a>
+                        <a href="guidelines.html">Y</a>
+                    </div>
+
+                </div>
+
+                <!-- QUICK LINKS -->
+
+                <div class="col-md-2">
+
+                    <h4 class="footer-heading">Quick Links</h4>
+
+                    <ul class="footer-links">
+                        <li><a href="mountain-stories.html">Success Stories</a></li>
+                        <li><a href="latestDevelopments.html">Latest Developments</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="locations.html">Our Adventure</a></li>
+                    </ul>
+
+                </div>
+
+                <!-- SITEMAP -->
+
+                <div class="col-md-3">
+
+                    <h4 class="footer-heading">Sitemap</h4>
+
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="mountain-stories.html">History</a></li>
+                        <li><a href="climbing-&-safety.html">Mountain Hazards</a></li>
+                        <li><a href="feedback.html">Feedback</a></li>
+                        <li><a href="feedback.html">Contact</a></li>
+                    </ul>
+
+                </div>
+
+                <!-- CONTACT DETAILS -->
+
+                <div class="col-md-3">
+
+                    <h4 class="footer-heading">Contact Us</h4>
+
+                    <p class="contact-detail">
+                        Email: info@alpineaascents.com
+                    </p>
+
+                    <p class="contact-detail">
+                        Location: Karachi, Pakistan
+                    </p>
+
+                    <div class="visitor-box">
+                        <span id="visitorCount">0</span>
+                    </div>
+
+                    <p class="visitor-text">Total Visitors</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- COPYRIGHT -->
+
+        <div class="footer-bottom">
+
+            <div class="container text-center">
+
+                <p>
+                    © 2026 Alpine Ascents. All Rights Reserved.
+                </p>
+
+                <p class="footer-motto">
+                    Explore More. Climb Higher. Discover Beyond.
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>.
+
+
+
+    <!-- Bootstrap JS -->
+    <script>
+        let visitors = localStorage.getItem("alpineVisitors");
+
+        if (visitors === null) {
+            visitors = 1;
+        } else {
+            visitors = Number(visitors) + 1;
+        }
+
+        localStorage.setItem("alpineVisitors", visitors);
+
+        document.getElementById("visitorCount").innerText = visitors;
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+
+        const hazardData = {
+            avalanche: {
+                image: "../assets/images/hazard  1.jpg",
+                risk: "HIGH RISK",
+                title: "Avalanches",
+                description: "An avalanche is a sudden flow of snow down a mountain slope. It can bury climbers and make mountain travel extremely dangerous.",
+                safety: [
+                    "Check avalanche forecasts before climbing.",
+                    "Avoid steep and unstable snow slopes.",
+                    "Carry avalanche safety equipment and follow trained guides."
+                ]
+            },
+
+            altitude: {
+                image: "../assets/images/hazard  2.jpg",
+                risk: "MODERATE-HIGH",
+                title: "Altitude Sickness",
+                description: "Altitude sickness occurs when the body cannot adjust to low oxygen levels at high elevations. It may cause headaches, nausea and dizziness.",
+                safety: [
+                    "Climb gradually and allow time to acclimatize.",
+                    "Stay hydrated and avoid overexertion.",
+                    "Descend if symptoms become severe or worsen."
+                ]
+            },
+
+            frostbite: {
+                image: "../assets/images/hazard  3.jpg",
+                risk: "HIGH RISK",
+                title: "Frostbite",
+                description: "Frostbite happens when skin and underlying tissues freeze due to extreme cold, especially on fingers, toes, nose and ears.",
+                safety: [
+                    "Wear insulated gloves, socks and warm clothing.",
+                    "Keep exposed skin covered.",
+                    "Get medical help if frostbite is suspected."
+                ]
+            },
+
+            weather: {
+                image: "../assets/images/hazard 4.jpg",
+                risk: "VARIABLE RISK",
+                title: "Bad Weather",
+                description: "Sudden storms, heavy snowfall, strong winds and lightning can make mountain climbing dangerous.",
+                safety: [
+                    "Check weather forecasts before your journey.",
+                    "Carry waterproof and warm clothing.",
+                    "Turn back or seek shelter when conditions become unsafe."
+                ]
+            }
+        };
+
+        function changeHazard(type, button) {
+
+            const hazard = hazardData[type];
+
+            document.getElementById("hazardImage").src = hazard.image;
+            document.getElementById("hazardRisk").textContent = hazard.risk;
+            document.getElementById("hazardTitle").textContent = hazard.title;
+            document.getElementById("hazardDescription").textContent = hazard.description;
+
+            const safetyList = document.getElementById("hazardSafety");
+
+            safetyList.innerHTML = "";
+
+            hazard.safety.forEach(function (tip) {
+                const li = document.createElement("li");
+                li.textContent = tip;
+                safetyList.appendChild(li);
+            });
+
+            document.querySelectorAll(".hazard-option").forEach(function (item) {
+                item.classList.remove("active");
+            });
+
+            button.classList.add("active");
+        }
+
+    </script>
+
+</body>
+
+</html>

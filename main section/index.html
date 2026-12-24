@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Dancing+Script:wght@700&display=swap"
+        rel="stylesheet">
+
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+
+    <link rel="stylesheet" href="../assets/css/link.css">
+
+
+</head>
+
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark alpine-navbar sticky-top">
+
+        <div class="container">
+
+            <!-- Website Logo -->
+            <a class="navbar-brand d-flex align-items-center" href="#">
+
+                <img src="../assets/images/logo 2.png" alt="Alpine Ascents Logo" class="navbar-logo">
+
+                <span class="brand-text">ALPINE ASCENTS</span>
+
+            </a>
+
+            <!-- Mobile Menu Button -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#alpineNav"
+                aria-controls="alpineNav" aria-expanded="false" aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <!-- Navigation Links -->
+            <div class="collapse navbar-collapse" id="alpineNav">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Home</a>
+                    </li>
+
+                     <li class="nav-item">
+                        <a class="nav-link active" href="latestDevelopments.html">Developments</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="mountain-stories.html">Mountain Stories</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="climbing-&-safety.html">Climbing & Safety</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="gallery.html">Gallery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="mountain-guide.html">Mountain Guide</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="guidelines.html">Guidelines</a>
+                    </li>
+
+                </ul>
+                <ul class="navbar-nav ms-auto">
+
+
+
+
+
+
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+    <div class="mountain-ticker">
+
+        <div class="container-fluid">
+
+            <div class="row align-items-center text-center g-3">
+
+                <div class="col-12 col-md-4">
+
+                    <div class="ticker-item justify-content-center">
+
+                        <i class="bi bi-calendar3"></i>
+                        <span id="current-date">Loading date...</span>
+
+                    </div>
+
+                </div>
+
+                <div class="col-12 col-md-4">
+
+                    <div class="ticker-item justify-content-center">
+
+                        <i class="bi bi-clock"></i>
+                        <span id="current-time">Loading time...</span>
+
+                    </div>
+
+                </div>
+
+                <div class="col-12 col-md-4">
+
+                    <div class="ticker-item justify-content-center">
+
+                        <i class="bi bi-geo-alt"></i>
+                        <span id="visitor-location">Detecting location...</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <section id="introduction" class="intro-section py-5">
+
+        <div class="container py-lg-5">
+
+            <div class="row align-items-center g-5">
+
+
+                <div class="col-lg-6">
+
+                    <div class="intro-content">
+
+                        <span class="intro-label">EXPLORE THE MOUNTAINS</span>
+
+                        <h2 class="intro-heading mt-3">
+                            Discover the World of <span class="script-font">Mountaineering</span>
+                        </h2>
+
+                        <p class="intro-text mt-4">
+                            Mountaineering is the exciting activity of climbing mountains
+                            using physical strength, technical skills and proper equipment.
+                            It allows adventurers to explore beautiful landscapes,
+                            challenge their limits and experience the wonders of nature.
+                        </p>
+
+                        <h5 class="intro-subheading mt-4">Why Do People Climb Mountains?</h5>
+
+                        <p class="intro-text">
+                            People enjoy mountaineering for adventure, personal achievement,
+                            physical fitness and the opportunity to explore some of the
+                            world's most breathtaking natural environments.
+                        </p>
+
+                        <h5 class="intro-subheading mt-4">Famous Mountain Ranges</h5>
+
+                        <div class="mountain-tags mt-3">
+                            <span>Himalayas</span>
+                            <span>Karakoram</span>
+                            <span>Alps</span>
+                            <span>Andes</span>
+                            <span>Rocky Mountains</span>
+                        </div>
+
+                        <a href="styles.html" class="btn intro-btn mt-4">
+                            Explore Climbing Styles
+                        </a>
+                    </div>
+
+                </div>
+
+                <!-- Right Side: Mountain Image -->
+                <div class="col-lg-6">
+
+                    <div class="intro-image-wrapper">
+
+                        <img src="../assets/images/hero.jpg" alt="Beautiful snow covered mountain landscape"
+                            class="img-fluid intro-image">
+
+                        <div class="image-caption">
+                            <h5>Beyond the Ordinary</h5>
+                            <p>Discover. Explore. Conquer.</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+    <section id="featured-mountains" class="featured-section py-5">
+
+        <div class="container">
+
+            <div class="text-center mb-5">
+                <h2>Featured Mountains</h2>
+                <p>Discover some of the world's most iconic peaks.</p>
+            </div>
+
+            <div class="row g-4">
+
+                <!-- Mount Everest -->
+                <div class="col-md-4">
+                    <div class="mountain-card">
+                        <img src="../assets/images/feature1.jpg" alt="Mount Everest">
+                        <div class="card-body">
+                            <h3>Mount Everest</h3>
+                            <p>Height: 8,848.86 metres</p>
+                            <p>Location: Nepal and China</p>
+                            <a href="mountain-guide.html" class="btn mountain-btn">Explore</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- K2 -->
+                <div class="col-md-4">
+                    <div class="mountain-card">
+                        <img src="../assets/images/feature2.jpg" alt="K2 Mountain">
+                        <div class="card-body">
+                            <h3>K2</h3>
+                            <p>Height: 8,611 metres</p>
+                            <p>Location: Pakistan and China</p>
+                            <a href="mountain-guide.html" class="btn mountain-btn">Explore</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Nanga Parbat -->
+                <div class="col-md-4">
+                    <div class="mountain-card">
+                        <img src="../assets/images/feature3.jpg" alt="Nanga Parbat">
+                        <div class="card-body">
+                            <h3>Nanga Parbat</h3>
+                            <p>Height: 8,126 metres</p>
+                            <p>Location: Gilgit-Baltistan, Pakistan</p>
+                            <a href="mountain-guide.html" class="btn mountain-btn">Explore</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Why Choose Mountaineering Section -->
+
+    <section class="why-mountaineering py-5">
+
+        <div class="container">
+
+            <div class="row align-items-center g-5">
+
+                <!-- Left Side Image -->
+
+                <div class="col-md-6">
+
+                    <img src="../assets/images/why 2.jpg" alt="Mountaineer standing on a mountain" class="why-image">
+
+                </div>
+
+                <!-- Right Side Content -->
+
+                <div class="col-md-6">
+
+                    <h2>Why Choose Mountaineering?</h2>
+
+                    <p class="why-description">
+                        Mountaineering is more than climbing mountains.
+                        It is a journey of courage, discovery and personal growth.
+                        It challenges you physically and mentally while connecting
+                        you with the beauty of nature.
+                    </p>
+
+                    <div class="benefit-item">
+
+                        <div>
+                            <h4>Adventure</h4>
+                            <p>Experience exciting challenges and unforgettable adventures.</p>
+                        </div>
+                    </div>
+
+                    <div class="benefit-item">
+
+                        <div>
+                            <h4>Physical Fitness</h4>
+                            <p>Build strength, stamina and improve your endurance.</p>
+                        </div>
+                    </div>
+
+                    <div class="benefit-item">
+
+                        <div>
+                            <h4>Teamwork</h4>
+                            <p>Develop trust, cooperation and team spirit.</p>
+                        </div>
+                    </div>
+
+                    <div class="benefit-item">
+
+                        <div>
+                            <h4>Exploration</h4>
+                            <p>Discover breathtaking landscapes and new destinations.</p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <!-- MAIN FOOTER -->
+
+    <footer class="main-footer">
+
+        <div class="container footer-content">
+
+            <div class="row g-4">
+
+                <!-- BRAND SECTION -->
+
+                <div class="col-md-4">
+
+                    <h3 class="footer-logo">Alpine Ascents</h3>
+
+                    <p class="footer-tagline">
+                        Explore Beyond Limits
+                    </p>
+
+                    <p class="footer-description">
+                        Discover the beauty of mountains, explore new
+                        adventures and experience the spirit of mountaineering.
+                    </p>
+
+                    <div class="social-links">
+                        <a href="index.html">F</a>
+                        <a href="locations.html">I</a>
+                        <a href="guidelines.html">Y</a>
+                    </div>
+
+                </div>
+
+                <!-- QUICK LINKS -->
+
+                <div class="col-md-2">
+
+                    <h4 class="footer-heading">Quick Links</h4>
+
+                    <ul class="footer-links">
+                        <li><a href="mountain-stories.html">Success Stories</a></li>
+                        <li><a href="latestDevelopments.html">Latest Developments</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="locations.html">Our Adventure</a></li>
+                    </ul>
+
+                </div>
+
+                <!-- SITEMAP -->
+
+                <div class="col-md-3">
+
+                    <h4 class="footer-heading">Sitemap</h4>
+
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="mountain-stories.html">History</a></li>
+                        <li><a href="climbing-&-safety.html">Mountain Hazards</a></li>
+                        <li><a href="feedback.html">Feedback</a></li>
+                        <li><a href="feedback.html">Contact</a></li>
+                    </ul>
+
+                </div>
+
+                <!-- CONTACT DETAILS -->
+
+                <div class="col-md-3">
+
+                    <h4 class="footer-heading">Contact Us</h4>
+
+                    <p class="contact-detail">
+                        Email: info@alpineaascents.com
+                    </p>
+
+                    <p class="contact-detail">
+                        Location: Karachi, Pakistan
+                    </p>
+
+                    <div class="visitor-box">
+                        <span id="visitorCount">0</span>
+                    </div>
+
+                    <p class="visitor-text">Total Visitors</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- COPYRIGHT -->
+
+        <div class="footer-bottom">
+
+            <div class="container text-center">
+
+                <p>
+                    © 2026 Alpine Ascents. All Rights Reserved.
+                </p>
+
+                <p class="footer-motto">
+                    Explore More. Climb Higher. Discover Beyond.
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>.
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"> </script>
+    <script>
+        let visitors = localStorage.getItem("alpineVisitors");
+
+        if (visitors === null) {
+            visitors = 1;
+        } else {
+            visitors = Number(visitors) + 1;
+        }
+
+        localStorage.setItem("alpineVisitors", visitors);
+
+        document.getElementById("visitorCount").innerText = visitors;
+        const dateElement = document.getElementById("current-date");
+        const timeElement = document.getElementById("current-time");
+        const locationElement = document.getElementById("visitor-location");
+
+
+        // 2. Display Today's Date
+        function updateDate() {
+
+            const today = new Date();
+
+            const options = {
+                weekday: "long",
+                year: "numeric",
+                month: "long",
+                day: "numeric"
+            };
+
+            dateElement.textContent = today.toLocaleDateString("en-US", options);
+        }
+
+
+        // 3. Display Live Time
+        function updateTime() {
+
+            const now = new Date();
+
+            timeElement.textContent = now.toLocaleTimeString("en-US", {
+                hour: "2-digit",
+                minute: "2-digit",
+                second: "2-digit",
+                hour12: true
+            });
+        }
+
+
+
+        updateDate();
+        updateTime();
+
+        setInterval(updateTime, 1000);
+
+
+        // 5. Detect Visitor Location
+        function getVisitorLocation() {
+
+            if (navigator.geolocation) {
+
+                navigator.geolocation.getCurrentPosition(
+
+                    async function (position) {
+
+                        const latitude = position.coords.latitude;
+                        const longitude = position.coords.longitude;
+
+                        try {
+
+                            const response = await fetch(
+                                `https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=${latitude}&lon=${longitude}`
+                            );
+
+                            const data = await response.json();
+
+                            const address = data.address;
+
+                            const city = address.city ||
+                                address.town ||
+                                address.village ||
+                                address.county;
+
+                            const country = address.country;
+
+                            locationElement.textContent =
+                                city && country
+                                    ? `${city}, ${country}`
+                                    : country || "Location unavailable";
+
+                        } catch (error) {
+
+                            locationElement.textContent = "Location unavailable";
+
+                        }
+
+                    },
+
+                    function (error) {
+
+                        locationElement.textContent = "Location permission denied";
+
+                    }
+                );
+
+            } else {
+
+                locationElement.textContent = "Location not supported";
+
+            }
+        }
+
+        getVisitorLocation();
+    </script>
+
+</body>
+
+
+</html>

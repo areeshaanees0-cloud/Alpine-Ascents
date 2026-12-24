@@ -1,0 +1,1692 @@
+
+   
+
+body {
+    position: relative;
+    min-height: 100vh;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    background-image: url('../images/bgimage13.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    z-index: -1;
+}
+
+
+/* =================================
+   NAVBAR
+================================= */
+
+.alpine-navbar {
+    background-color: #092C35;
+    padding: 5px 0;
+    box-shadow: 0 4px 15px rgba(9, 44, 53, 0.20);
+}
+
+.alpine-navbar .container {
+    max-width: 100%;
+    padding-left: 25px;
+    padding-right: 35px;
+}
+
+.navbar-logo {
+    width: 85px;
+    height: 48px;
+    object-fit: contain;
+    margin-right: 8px;
+}
+
+.alpine-navbar .navbar-brand {
+    color: #F4FAFA;
+    padding: 0;
+}
+
+.brand-text {
+    font-family: 'Cinzel', serif;
+    font-size: 19px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.alpine-navbar .nav-link {
+    color: #C5E4E8;
+    font-weight: 600;
+    margin-left: 12px;
+    transition: 0.3s ease;
+}
+
+.alpine-navbar .nav-link:hover,
+.alpine-navbar .nav-link.active {
+    color: #ffffff;
+}
+
+.alpine-navbar .navbar-toggler {
+    border-color: #C5E4E8;
+}
+
+.alpine-navbar .navbar-toggler:focus {
+    box-shadow: 0 0 0 3px rgba(197, 228, 232, 0.3);
+}
+
+
+/* =================================
+   MOUNTAIN TICKER
+================================= */
+
+.mountain-ticker {
+    background-color: #124E59;
+    color: #F4FAFA;
+    padding: 12px 20px;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+}
+
+.ticker-item {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.ticker-item i {
+    color: #C5E4E8;
+    font-size: 17px;
+}
+
+
+/* =================================
+   INTRODUCTION SECTION
+================================= */
+
+.intro-section {
+    background-color: transparent;
+    color: #f4f4fa;
+}
+
+.intro-content {
+    background: rgba(244, 250, 250, 0.88);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+
+    padding: 30px;
+    border-radius: 18px;
+
+    border: 1px solid rgba(197, 228, 232, 0.8);
+
+    box-shadow: 0 12px 35px rgba(9, 44, 53, 0.20);
+}
+
+.intro-label {
+    display: inline-block;
+    color: #124E59;
+    background-color: #C5E4E8;
+
+    padding: 8px 14px;
+    border-radius: 30px;
+
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.intro-heading {
+    color: #092C35;
+    font-size: 3.2rem;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.intro-heading span {
+    color: #287C89;
+}
+
+.script-font {
+    font-family: 'Dancing Script', cursive;
+    font-size: 1.15em;
+    font-weight: 700;
+    color: #287C89;
+}
+
+.intro-text {
+    color: #124E59;
+    font-size: 15px;
+    line-height: 1.8;
+    font-weight: 500;
+}
+
+.intro-subheading {
+    color: #092C35;
+    font-weight: 800;
+
+    border-left: 4px solid #287C89;
+    padding-left: 12px;
+}
+
+
+/* =================================
+   MOUNTAIN TAGS
+================================= */
+
+.mountain-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.mountain-tags span {
+    background-color: rgba(197, 228, 232, 0.9);
+    color: #092C35;
+
+    padding: 9px 15px;
+    border-radius: 30px;
+
+    font-size: 13px;
+    font-weight: 600;
+}
+
+
+/* =================================
+   INTRODUCTION BUTTON
+================================= */
+
+.intro-btn {
+    background-color: #287C89;
+    color: #ffffff;
+
+    padding: 12px 25px;
+    border-radius: 6px;
+
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.intro-btn:hover {
+    background-color: #C5E4E8;
+    color: #092C35;
+}
+
+
+/* =================================
+   INTRODUCTION IMAGE
+================================= */
+
+.intro-image-wrapper {
+    position: relative;
+
+    background-color: rgba(244, 250, 250, 0.85);
+    padding: 12px;
+    border-radius: 22px;
+
+    box-shadow: 0 15px 35px rgba(9, 44, 53, 0.25);
+}
+
+.intro-image {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 5 / 4;
+
+    object-fit: cover;
+    border-radius: 18px;
+    display: block;
+}
+
+.image-caption {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    right: 20px;
+
+    padding: 20px;
+
+    background: rgba(9, 44, 53, 0.85);
+    color: white;
+    border-radius: 10px;
+}
+
+.image-caption h5 {
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.image-caption p {
+    margin-bottom: 0;
+    color: #C5E4E8;
+}
+
+
+/* =================================
+   TYPES & STYLES SECTION
+================================= */
+
+.types-section {
+    background-color: #C5E4E8;
+}
+
+.types-label {
+    color: #287C89;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.types-heading {
+    color: #092C35;
+    font-size: 36px;
+    font-weight: 800;
+}
+
+.types-heading span {
+    color: #287C89;
+}
+
+.types-description {
+    color: #526A70;
+    font-size: 16px;
+}
+
+
+/* =================================
+   MOUNTAIN CARDS
+================================= */
+
+.mountain-card {
+    background-color: #F4FAFA;
+    border: none;
+    border-radius: 14px;
+    overflow: hidden;
+
+
+    box-shadow: 0 5px 18px rgba(9, 44, 53, 0.10);
+    transition: 0.3s ease;
+}
+
+.mountain-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(9, 44, 53, 0.18);
+}
+
+.mountain-card img {
+    width: calc(100% - 20px);
+    height: 200px;
+
+    object-fit: cover;
+
+    margin: 10px 10px 0;
+    border-radius: 10px;
+
+    display: block;
+}
+
+.mountain-card .card-body {
+    padding: 22px;
+}
+
+.mountain-card .card-title {
+    color: #124E59;
+    font-size: 19px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.mountain-card .card-text {
+    color: #526A70;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.guideline-card {
+    background-color: #F4FAFA;
+    border: 1px solid #C5E4E8;
+    border-radius: 15px;
+    transition: 0.3s ease;
+}
+
+.guideline-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(9, 44, 53, 0.15);
+}
+
+.guideline-card .card-title {
+    color: #092C35;
+    font-weight: bold;
+}
+
+.guideline-card .form-check {
+    margin-bottom: 12px;
+}
+
+.guideline-card .form-check-input:checked {
+    background-color: #287C89;
+    border-color: #287C89;
+}
+
+.progress {
+    background-color: #C5E4E8;
+}
+
+.progress-bar {
+    background-color: #287C89;
+}
+
+.guidelines-page {
+    background-image: none !important;
+    background-color: #F4FAFA !important;
+    color: #092C35;
+    font-family: Arial, sans-serif;
+}
+
+/* Main Heading */
+
+.guidelines-page h1 {
+    color: #092C35;
+    font-weight: 700;
+}
+
+.guidelines-page .lead {
+    color: #124E59;
+    font-size: 18px;
+}
+
+/* Checklist Cards */
+
+.guidelines-page .guideline-card {
+    background-color: #FFFFFF;
+    border: 1px solid #C5E4E8;
+    border-radius: 15px;
+    box-shadow: 0 3px 12px rgba(9, 44, 53, 0.08);
+}
+
+.guidelines-page .card-title {
+    color: #092C35;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.guidelines-page .card-body p {
+    color: #52666B !important;
+    font-size: 15px;
+}
+
+.guidelines-page .form-check-label {
+    color: #263F45;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.guidelines-page h6 {
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.guidelines-page hr {
+    border-color: #C5E4E8;
+    opacity: 1;
+}
+
+/* Progress Section */
+
+.guidelines-page #progress-text {
+    color: #092C35;
+    font-weight: 600;
+}
+
+html:has(body.guidelines-page) {
+    background: #F4FAFA !important;
+}
+
+body.guidelines-page {
+    background: #F4FAFA !important;
+    background-image: none !important;
+    background-attachment: scroll !important;
+    background-size: auto !important;
+    background-position: initial !important;
+    background-repeat: repeat !important;
+}
+
+/* Remove Background Overlay */
+
+body.guidelines-page::before,
+body.guidelines-page::after {
+    background: none !important;
+    background-image: none !important;
+    content: none !important;
+}
+
+/* Main Content Background */
+
+.guidelines-page main {
+    background: #F4FAFA !important;
+    background-image: none !important;
+}
+
+/* Premium History Heading */
+#history {
+    background-image: linear-gradient(rgba(9, 44, 53, 0.85), rgba(9, 44, 53, 0.85)), url("../assets/images/images1.jpg");
+}
+
+#history .text-center h2 {
+    color: #FFFFFF;
+    font-family: 'Cinzel', serif;
+    font-size: 44px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-align: center;
+    text-shadow: 0 3px 12px rgba(9, 44, 53, 0.9);
+    margin-bottom: 18px;
+    position: relative;
+    display: inline-block;
+}
+
+#history .text-center h2::after {
+    content: "";
+    display: block;
+    width: 120px;
+    height: 4px;
+    background: linear-gradient(to right,
+            transparent,
+            #C5E4E8,
+            #287C89,
+            #C5E4E8,
+            transparent);
+    margin: 18px auto 0;
+    border-radius: 10px;
+    box-shadow: 0 0 12px rgba(197, 228, 232, 0.7);
+}
+
+#history .text-center p {
+    color: #FFFFFF;
+    font-size: 16px;
+    letter-spacing: 0.5px;
+    text-shadow: 1px 2px 6px #092C35;
+}
+
+/* Records Cards */
+
+
+/* FAMOUS RECORDS TIMELINE */
+
+#records {
+    padding: 70px 0;
+}
+
+/* Heading */
+
+#records .records-heading h2 {
+    color: #F4FAFA;
+    font-family: 'Cinzel', serif;
+    font-size: 38px;
+    font-weight: 700;
+    text-shadow: 2px 2px 10px #092C35;
+}
+
+#records .records-heading p {
+    color: #F4FAFA;
+    font-size: 16px;
+}
+
+/* Timeline Line */
+
+.record-timeline {
+    position: relative;
+}
+
+.record-timeline::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    width: 3px;
+    background-color: #287C89;
+    transform: translateX(-50%);
+}
+
+/* Each Record */
+
+.record-item {
+    position: relative;
+    margin-bottom: 65px;
+}
+
+/* Timeline Dot */
+
+.record-item::before {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 17px;
+    height: 17px;
+    background-color: #C5E4E8;
+    border: 4px solid #287C89;
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+}
+
+/* Images */
+
+.record-image {
+    padding: 20px 35px;
+}
+
+.record-image img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.25);
+    transition: 0.4s ease;
+}
+
+.record-image img:hover {
+    transform: scale(1.03);
+}
+
+/* Record Text */
+
+.record-content {
+    padding: 25px 45px;
+}
+
+.record-year {
+    display: block;
+    color: #C5E4E8;
+    font-family: 'Cinzel', serif;
+    font-size: 48px;
+    font-weight: 800;
+    text-shadow: 2px 2px 8px #092C35;
+}
+
+.record-content h3 {
+    color: #FFFFFF;
+    font-family: 'Cinzel', serif;
+    font-size: 23px;
+    font-weight: 700;
+    margin: 8px 0 15px;
+}
+
+.record-content p {
+    color: #F4FAFA;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.record-content p b {
+    color: #C5E4E8;
+}
+
+/* Remove Background Image from Records Section */
+
+#records {
+    background: #F4FAFA !important;
+}
+
+/* Dark Text for Light Background */
+
+#records .records-heading h2 {
+    color: #092C35 !important;
+    text-shadow: none !important;
+}
+
+#records .records-heading p {
+    color: #124E59 !important;
+}
+
+#records .record-year {
+    color: #287C89;
+    text-shadow: none;
+}
+
+#records .record-content h3 {
+    color: #092C35;
+}
+
+#records .record-content p {
+    color: #124E59;
+}
+
+#records .record-content p b {
+    color: #092C35;
+}
+
+/* ORGANIZATIONS - History jaisa look */
+#organizations{
+     background-image: linear-gradient(rgba(9, 44, 53, 0.85), rgba(9, 44, 53, 0.85)), url("../images/images1.jpg");
+}
+.org-heading {
+    color: white;
+    text-align: center;
+    font-weight: 800;
+    font-size: 38px;
+    text-shadow: 2px 2px 8px black;
+}
+
+.org-sub {
+    color: white;
+    text-align: center;
+    text-shadow: 1px 1px 5px black;
+    margin-bottom: 30px;
+}
+
+.org-card {
+    background: white;
+    border-radius: 20px;
+    padding: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.4);
+    transition: all 0.3s ease;
+    text-align: center;
+}
+
+.org-card:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.6);
+    cursor: pointer;
+}
+
+.org-img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.org-card h5 {
+    text-align: center;
+    font-weight: 700;
+    margin-top: 15px;
+}
+
+.org-desc {
+    color: #555;
+    font-size: 14px;
+}
+
+.org-btn {
+    background: #222;
+    color: white;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 20px;
+    margin-top: 10px;
+}
+
+.org-btn:hover {
+    background: #007bff;
+}
+
+.org-city {
+    color: #287C89;
+    font-size: 14px;
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 8px;
+}
+
+.location-heading {
+    color: white;
+    text-align: center;
+    font-size: 38px;
+    font-weight: 800;
+    text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.8);
+}
+
+#success {
+    background-image: linear-gradient(rgba(9, 44, 53, 0.85), rgba(9, 44, 53, 0.85)), url("../assets/images/images1.jpg");
+}
+
+#success .card {
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+    overflow: hidden;
+    border: none;
+}
+
+#success .card-img-top {
+    height: 220px;
+    object-fit: cover;
+}
+
+#success .badge {
+    background: #0d6efd;
+    font-size: 11px;
+    padding: 6px 12px;
+    border-radius: 20px;
+}
+
+#success {
+    text-align: center;
+}
+
+#success h6 {
+    color: white;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+#success h1 {
+    font-weight: 800;
+    font-size: 36px;
+    color: white;
+    margin-bottom: 10px;
+}
+
+#success p {
+    color: white;
+    font-size: 16px;
+}
+
+
+#success .card-body p {
+    color: #333;
+}
+
+#success .card-body h4 {
+    color: #092C35;
+}
+
+#latest-developments {
+    background-image: linear-gradient(rgba(9, 44, 53, 0.85), rgba(9, 44, 53, 0.85)), url("../assets/images/images1.jpg");
+}
+
+#latest-developments .card {
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+    overflow: hidden;
+    border: none;
+}
+
+#latest-developments .card-img-top {
+    height: 220px;
+    object-fit: cover;
+}
+
+#latest-developments .badge {
+    background: #0d6efd;
+    font-size: 11px;
+    padding: 6px 12px;
+    border-radius: 20px;
+}
+
+#latest-developments {
+    text-align: center;
+}
+
+#latest-developments h6 {
+    color: white;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+#latest-developments h1 {
+    font-weight: 800;
+    font-size: 36px;
+    color: white;
+    margin-bottom: 10px;
+}
+
+#latest-developments p {
+    color: white;
+    font-size: 16px;
+}
+
+/* Card ke andar wala text */
+#latest-developments .card-body p {
+    color: #333;
+}
+
+#latest-developments .card-body h4 {
+    color: #092C35;
+}
+
+
+/* HAZARDS SECTION */
+
+#hazards {
+    background: #F4FAFA !important;
+    padding: 70px 0;
+}
+
+#hazards .hazard-heading span {
+    color: #287C89;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 4px;
+}
+
+#hazards .hazard-heading h1 {
+    color: #092C35;
+    font-family: 'Cinzel', serif;
+    font-size: 44px;
+    font-weight: 800;
+    margin: 15px 0;
+}
+
+#hazards .hazard-heading p {
+    color: #124E59;
+    font-size: 16px;
+}
+
+/* Hazard Buttons */
+
+#hazards .hazard-option {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 22px 18px;
+    margin-bottom: 15px;
+    background: #FFFFFF;
+    border: 1px solid #C5E4E8;
+    border-radius: 12px;
+    color: #092C35;
+    font-weight: 700;
+    text-align: left;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#hazards .hazard-option span:first-child {
+    color: #287C89;
+}
+
+#hazards .hazard-option .risk-text {
+    margin-left: auto;
+    font-size: 10px;
+    color: #287C89;
+}
+
+#hazards .hazard-option:hover,
+#hazards .hazard-option.active {
+    background: #092C35;
+    color: #FFFFFF;
+    transform: translateX(5px);
+}
+
+/* Hazard Detail Panel */
+
+#hazards .hazard-detail {
+    background: #FFFFFF;
+    border-radius: 18px;
+    overflow: hidden;
+    border: 1px solid #C5E4E8;
+    box-shadow: 0 8px 25px rgba(9, 44, 53, 0.12);
+}
+
+#hazards #hazardImage {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+}
+
+#hazards .hazard-info {
+    padding: 28px;
+}
+
+#hazards #hazardRisk {
+    color: #287C89;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+#hazards .hazard-info h2 {
+    color: #092C35;
+    font-family: 'Cinzel', serif;
+    font-weight: 700;
+    margin: 12px 0;
+}
+
+#hazards .hazard-info p,
+#hazards .hazard-info li {
+    color: #124E59;
+    line-height: 1.8;
+}
+
+#hazards .hazard-info h4 {
+    color: #092C35;
+    font-weight: 700;
+    margin-top: 22px;
+}
+
+#hazards #hazardSafety {
+    padding-left: 20px;
+}
+
+
+
+
+
+/* GALLERY SECTION */
+
+/* GALLERY SECTION */
+
+.gallery-section {
+    padding: 70px 0;
+    background: linear-gradient(
+        135deg,
+        #092C35 0%,
+        #124E59 50%,
+        #092C35 100%
+    );
+}
+
+/* Gallery Heading */
+
+#gallery .gallery-heading h6 {
+    color: #C5E4E8;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    margin-bottom: 15px;
+}
+
+#gallery .gallery-heading h2 {
+    color: #FFFFFF;
+    font-family: 'Cinzel', serif;
+    font-size: 46px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+#gallery .gallery-heading p {
+    color: #C5E4E8;
+    font-size: 16px;
+    margin-bottom: 35px;
+}
+
+/* Gallery Filters */
+
+.gallery-filters {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.gallery-filter {
+    background: transparent;
+    color: #C5E4E8;
+    border: 1px solid #287C89;
+    padding: 10px 22px;
+    border-radius: 30px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.gallery-filter:hover,
+.gallery-filter.active {
+    background: #287C89;
+    color: white;
+}
+
+/* Masonry Layout */
+
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-rows: 220px;
+    gap: 18px;
+}
+
+.gallery-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 15px;
+    padding: 0;
+}
+
+.gallery-item.tall {
+    grid-row: span 2;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.08);
+}
+
+/* Image Overlay */
+
+.gallery-overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 25px;
+    background: linear-gradient(
+        transparent 35%,
+        rgba(9, 44, 53, 0.95)
+    );
+    color: white;
+    opacity: 0;
+    transition: 0.4s;
+}
+
+.gallery-item:hover .gallery-overlay {
+    opacity: 1;
+}
+
+.gallery-overlay span {
+    color: #C5E4E8;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+.gallery-overlay h3 {
+    color: white;
+    font-family: 'Cinzel', serif;
+    font-size: 20px;
+    font-weight: 700;
+    margin: 0;
+}
+
+
+/* ADVENTURE SECTION */
+
+.adventure-section {
+    padding: 90px 0;
+    background: linear-gradient(
+        135deg,
+        #092C35,
+        #124E59,
+        #092C35
+    );
+}
+
+/* Video Styling */
+
+.video-container {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border-radius: 18px;
+    border: 3px solid #287C89;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+}
+
+.video-container iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* Text Styling */
+
+.adventure-subtitle {
+    color: #C5E4E8;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    margin-bottom: 18px;
+}
+
+.adventure-title {
+    color: #FFFFFF;
+    font-family: 'Cinzel', serif;
+    font-size: 34px;
+    font-weight: 700;
+    margin-bottom: 22px;
+}
+
+.adventure-text {
+    color: #C5E4E8;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 18px;
+}
+
+/* Explore Button */
+
+.adventure-btn {
+    display: inline-block;
+    background: #287C89;
+    color: white;
+    padding: 12px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.adventure-btn:hover {
+    background: #124E59;
+    color: white;
+    transform: translateY(-3px);
+}
+
+
+#techniques {
+    background-image: linear-gradient(rgba(9, 44, 53, 0.85), rgba(9, 44, 53, 0.85)), url("../images/images1.jpg");
+    background-size: cover;
+    background-position: center;
+    padding: 40px 0;
+}
+
+.page-title {
+
+    font-family: 'Cormorant', 'Garamond';
+    font-weight: 700;
+
+    text-align: center;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: white;
+}
+
+.page-subtitle {
+    text-align: center;
+    color: #C5E4E8;
+    max-width: 750px;
+    margin: 15px auto 30px;
+    line-height: 1.7;
+}
+
+
+.technique-card {
+    background: #FFFFFF;
+    border: 1px solid #C5E4E8;
+    border-radius: 16px;
+    overflow: hidden;
+    width: 100%;
+    height: 600px;
+    min-height: 364px;
+    transition: 0.3s;
+}
+
+
+.technique-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.3);
+}
+
+.technique-card img {
+    width: 90%;
+    height: 190px;
+    object-fit: cover;
+    display: block;
+    margin: 15px auto 0;
+    border-radius: 10px;
+}
+
+.technique-card .card-body {
+    padding: 22px;
+}
+
+.technique-card h2 {
+    color: #092C35;
+    font-size: 22px;
+    font-weight: bold;
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.technique-card h3 {
+    color: #124E59;
+    font-size: 16px;
+    margin-top: 15px;
+    font-size: 20px;
+}
+
+.technique-card p {
+    color: #092C35;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+#sheltering {
+    background-image: linear-gradient(rgba(9, 44, 53, 0.85), rgba(9, 44, 53, 0.85)), url("../assets/images/images1.jpg");
+    background-size: cover;
+    background-position: center;
+    padding: 40px 0;
+}
+
+.main-heading {
+    font-family: 'Cormorant', 'Garamond';
+    text-align: center;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: white !important;
+}
+
+#sheltering .intro {
+
+    text-align: center;
+    color: #C5E4E8 !important;
+    max-width: 750px;
+    margin: 15px auto 30px;
+    line-height: 1.7;
+}
+
+.shelter-card {
+    background: #124E59 !important;
+    background-color: #124E59 !important;
+    border: 1px solid rgba(197, 228, 232, 0.3);
+    border-radius: 16px;
+    overflow: hidden;
+    height: 100%;
+    transition: 0.3s;
+}
+
+.shelter-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.3);
+}
+
+.shelter-card img {
+    width: 90%;
+    height: 190px;
+    object-fit: cover;
+    display: block;
+    margin: 15px auto 0;
+    border-radius: 10px;
+}
+
+.shelter-card .card-body {
+    padding: 22px;
+}
+
+.shelter-card .card-title {
+    color: white !important;
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.shelter-card h3 {
+    color: #C5E4E8 !important;
+    font-size: 16px;
+    margin-top: 15px;
+}
+
+.shelter-card p {
+    color: whitesmoke !important;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.featured-section {
+    background-color: #F4FAFA;
+    padding: 60px 0;
+}
+
+.featured-section h2 {
+    color: #092C35;
+    font-family: 'Cinzel', serif;
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.featured-section .text-center p {
+    color: #124E59;
+    font-size: 16px;
+}
+
+/* Mountain Cards */
+
+.mountain-card {
+    background-color: #FFFFFF;
+    border: 1px solid #C5E4E8;
+    border-radius: 15px;
+    overflow: hidden;
+    height: 100%;
+    box-shadow: 0 5px 15px rgba(9, 44, 53, 0.10);
+    transition: 0.3s ease;
+    box-sizing: border-box;
+
+}
+
+.mountain-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(9, 44, 53, 0.20);
+}
+
+.mountain-card img {
+    display: block;
+    width: calc(100% - 20px);
+    height: 220px;
+    object-fit: cover;
+    margin: 10px auto 0;
+    border-radius: 10px;
+}
+
+.mountain-card .card-body {
+    padding: 22px;
+}
+
+.mountain-card h3 {
+    color: #092C35;
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.mountain-card p {
+    color: #124E59;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.mountain-btn {
+    background-color: #124E59;
+    color: #FFFFFF;
+    border-radius: 7px;
+    padding: 9px 22px;
+    margin-top: 12px;
+    transition: 0.3s;
+}
+
+.mountain-btn:hover {
+    background-color: #287C89;
+    color: #FFFFFF;
+}
+
+/* ===== MAIN FOOTER ===== */
+
+.main-footer {
+    background-color: #092c35;
+    color: #f4fafa;
+    padding-top: 55px;
+    margin-top: 50px;
+}
+
+/* FOOTER CONTENT */
+
+.footer-content {
+    padding-bottom: 40px;
+}
+
+/* BRAND SECTION */
+
+.footer-logo {
+    color: #f4fafa;
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    text-shadow: none;
+}
+
+.footer-tagline {
+    color: #c5e4e8;
+    font-style: italic;
+    margin-bottom: 18px;
+}
+
+.footer-description {
+    color: #c5e4e8;
+    line-height: 1.7;
+    max-width: 300px;
+}
+footer {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    background-color: #092C35;
+}
+
+footer .container {
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+}
+/* SOCIAL ICONS */
+
+.social-links {
+    display: flex;
+    gap: 12px;
+    margin-top: 22px;
+}
+
+.social-links a {
+    width: 40px;
+    height: 40px;
+    background-color: #124e59;
+    color: #f4fafa;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    background-color: #287c89;
+    transform: translateY(-4px);
+    color: #ffffff;
+}
+
+/* FOOTER HEADINGS */
+
+.footer-heading {
+    color: #c5e4e8;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 22px;
+    text-shadow: none;
+}
+
+/* QUICK LINKS AND SITEMAP */
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li {
+    margin-bottom: 13px;
+}
+
+.footer-links a {
+    color: #f4fafa;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #c5e4e8;
+    padding-left: 6px;
+}
+
+/* CONTACT DETAILS */
+
+.contact-detail {
+    color: #f4fafa;
+    margin-bottom: 20px;
+    line-height: 1.6;
+    word-wrap: break-word;
+}
+
+/* VISITOR COUNTER */
+
+.visitor-box {
+    background-color: #124e59;
+    border: 1px solid #287c89;
+    border-radius: 8px;
+    padding: 12px 5px;
+    text-align: center;
+    margin-top: 15px;
+}
+
+.visitor-box span {
+    color: #f4fafa;
+    font-size: 30px;
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+.visitor-text {
+    color: #c5e4e8;
+    text-align: center;
+    margin-top: 12px;
+}
+
+/* COPYRIGHT */
+
+.footer-bottom {
+    background-color: #092c35;
+    border-top: 1px solid #287c89;
+    padding: 20px 0 5px;
+}
+
+.footer-bottom p {
+    color: #c5e4e8;
+    margin-bottom: 12px;
+}
+
+.footer-motto {
+    font-style: italic;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 767px) {
+
+    .main-footer {
+        padding-top: 40px;
+    }
+
+    .footer-content {
+        text-align: center;
+    }
+
+    .footer-description {
+        margin: auto;
+    }
+
+    .social-links {
+        justify-content: center;
+    }
+
+    .visitor-box {
+        max-width: 180px;
+        margin: 15px auto;
+    }
+
+    .footer-bottom {
+        text-align: center;
+    }
+
+}
+
+/* Why Choose Mountaineering Section */
+
+.why-mountaineering {
+    background-color: #092C35;
+    padding: 70px 0;
+}
+
+/* Mountain Image */
+
+.why-image {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 5px solid #C5E4E8;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+
+/* Section Heading */
+
+.why-mountaineering h2 {
+    color: #F4FAFA;
+    font-family: 'Cinzel', serif;
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+/* Premium Success Stories Heading */
+
+#success .text-center h6 {
+    color: #C5E4E8;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    margin-bottom: 12px;
+    text-shadow: 1px 2px 5px #092C35;
+}
+
+#success .text-center h1 {
+    color: #FFFFFF;
+    font-family: 'Cinzel', serif;
+    font-size: 44px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-shadow: 0 3px 12px rgba(9, 44, 53, 0.9);
+    margin-bottom: 18px;
+    display: inline-block;
+}
+
+#success .text-center h1::after {
+    content: "";
+    display: block;
+    width: 120px;
+    height: 4px;
+    background: linear-gradient(to right,
+            transparent,
+            #C5E4E8,
+            #287C89,
+            #C5E4E8,
+            transparent);
+    margin: 18px auto 0;
+    border-radius: 10px;
+    box-shadow: 0 0 12px rgba(197, 228, 232, 0.7);
+}
+
+#success #final {
+    color: #FFFFFF;
+    font-size: 16px;
+    text-shadow: 1px 2px 6px #092C35;
+}
+
+/* Why Choose Mountaineering - Text Visibility */
+
+.why-mountaineering h2 {
+    color: #F4FAFA !important;
+}
+
+.why-mountaineering p {
+    color: #C5E4E8 !important;
+    line-height: 1.8;
+}
+
+.why-mountaineering h3,
+.why-mountaineering h4 {
+    color: #C5E4E8 !important;
+    font-weight: 700;
+}
+
+.why-mountaineering .benefit-item {
+    color: #F4FAFA !important;
+}
